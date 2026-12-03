@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:07:46.021Z",
+  "generatedAt": "2026-12-03T19:34:13.773Z",
   "config": {
     "sldMaxLength": 2,
     "mode": "mixed",
@@ -20,17 +20,17 @@
     ]
   },
   "summary": {
-    "total": 15928,
+    "total": 15933,
     "available": {
-      "total": 6,
-      "standard": 6,
+      "total": 5,
+      "standard": 5,
       "premium": 0
     },
     "unavailable": {
-      "total": 15922,
-      "registered": 9785,
-      "other": 3623,
-      "error": 2514
+      "total": 15928,
+      "registered": 9769,
+      "other": 2829,
+      "error": 3330
     }
   },
   "results": [
@@ -54,12 +54,6 @@
     },
     {
       "domain": "6l.nz",
-      "price": "15.60",
-      "currency": "USD",
-      "tier": "standard"
-    },
-    {
-      "domain": "7i.nz",
       "price": "15.60",
       "currency": "USD",
       "tier": "standard"
