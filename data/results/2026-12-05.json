@@ -111587,7 +111587,35 @@
       "tld": "us",
       "status": "unavailable",
       "reason": "error"
+    },
+    {
+      "domain": "ks.us",
+      "sld": "ks",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "ky.us",
+      "sld": "ky",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "vi.us",
+      "sld": "vi",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "vt.us",
+      "sld": "vt",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
     }
   ],
-  "updatedAt": "2026-12-05T00:54:40.475Z"
+  "updatedAt": "2026-12-06T00:04:52.329Z"
 }
