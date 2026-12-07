@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T00:04:52.337Z",
+  "generatedAt": "2026-12-07T00:06:19.622Z",
   "config": {
     "sldMaxLength": 2,
     "mode": "mixed",
@@ -20,17 +20,17 @@
     ]
   },
   "summary": {
-    "total": 15942,
+    "total": 15914,
     "available": {
-      "total": 1,
-      "standard": 1,
+      "total": 4,
+      "standard": 4,
       "premium": 0
     },
     "unavailable": {
-      "total": 15941,
-      "registered": 9820,
-      "other": 3435,
-      "error": 2686
+      "total": 15910,
+      "registered": 9822,
+      "other": 4841,
+      "error": 1247
     }
   },
   "results": [
@@ -42,12 +42,6 @@
     },
     {
       "domain": "5j.nz",
-      "price": "15.60",
-      "currency": "USD",
-      "tier": "standard"
-    },
-    {
-      "domain": "6i.nz",
       "price": "15.60",
       "currency": "USD",
       "tier": "standard"
