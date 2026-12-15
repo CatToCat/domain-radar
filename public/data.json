@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T07:39:37.637Z",
+  "generatedAt": "2026-12-15T13:55:40.280Z",
   "config": {
     "sldMaxLength": 2,
     "mode": "mixed",
@@ -20,20 +20,26 @@
     ]
   },
   "summary": {
-    "total": 15922,
+    "total": 15949,
     "available": {
-      "total": 3,
-      "standard": 3,
+      "total": 4,
+      "standard": 4,
       "premium": 0
     },
     "unavailable": {
-      "total": 15919,
-      "registered": 9259,
-      "other": 3855,
-      "error": 2805
+      "total": 15945,
+      "registered": 9815,
+      "other": 3034,
+      "error": 3096
     }
   },
   "results": [
+    {
+      "domain": "0e.nz",
+      "price": "15.60",
+      "currency": "USD",
+      "tier": "standard"
+    },
     {
       "domain": "3l.nz",
       "price": "15.60",
