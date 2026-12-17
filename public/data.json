@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:01:35.422Z",
+  "generatedAt": "2026-12-17T22:03:09.971Z",
   "config": {
     "sldMaxLength": 2,
     "mode": "mixed",
@@ -20,17 +20,17 @@
     ]
   },
   "summary": {
-    "total": 15971,
+    "total": 15943,
     "available": {
-      "total": 4,
-      "standard": 4,
+      "total": 3,
+      "standard": 3,
       "premium": 0
     },
     "unavailable": {
-      "total": 15967,
-      "registered": 9802,
-      "other": 3682,
-      "error": 2483
+      "total": 15940,
+      "registered": 9823,
+      "other": 3296,
+      "error": 2821
     }
   },
   "results": [
