@@ -111663,7 +111663,168 @@
       "tld": "us",
       "status": "unavailable",
       "reason": "error"
+    },
+    {
+      "domain": "bc.ca",
+      "sld": "bc",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "ab.ca",
+      "sld": "ab",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "mb.ca",
+      "sld": "mb",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "nb.ca",
+      "sld": "nb",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "nl.ca",
+      "sld": "nl",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "nf.ca",
+      "sld": "nf",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "nt.ca",
+      "sld": "nt",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "nu.ca",
+      "sld": "nu",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "ns.ca",
+      "sld": "ns",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "on.ca",
+      "sld": "on",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "pe.ca",
+      "sld": "pe",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "qc.ca",
+      "sld": "qc",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "sk.ca",
+      "sld": "sk",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "yk.ca",
+      "sld": "yk",
+      "tld": "ca",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "gu.us",
+      "sld": "gu",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "ut.us",
+      "sld": "ut",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "va.us",
+      "sld": "va",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "vi.us",
+      "sld": "vi",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "vt.us",
+      "sld": "vt",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "wa.us",
+      "sld": "wa",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "wi.us",
+      "sld": "wi",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "wv.us",
+      "sld": "wv",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
+    },
+    {
+      "domain": "wy.us",
+      "sld": "wy",
+      "tld": "us",
+      "status": "unavailable",
+      "reason": "error"
     }
   ],
-  "updatedAt": "2026-12-16T08:35:55.412Z"
+  "updatedAt": "2026-12-17T00:01:35.401Z"
 }
